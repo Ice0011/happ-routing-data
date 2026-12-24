@@ -10,9 +10,9 @@
   "DomesticDNSType": "DoH",
   "DomesticDNSDomain": "https://77.88.8.8/dns-query",
   "DomesticDNSIP": "77.88.8.8",
-  "Geoipurl": "https://cdn.jsdelivr.net/gh/Ice0011/happ-routing-data@c99ce5a8c141c15d1ca957548db1597aa8173dc5/geoip.dat",
-  "Geositeurl": "https://cdn.jsdelivr.net/gh/Ice0011/happ-routing-data@c99ce5a8c141c15d1ca957548db1597aa8173dc5/geosite.dat",
-  "LastUpdated": "1798041103",
+  "Geoipurl": "https://cdn.jsdelivr.net/gh/Ice0011/happ-routing-data@1f19f9766d66cd857c3bcb319afb66fb7a463a0c/geoip.dat",
+  "Geositeurl": "https://cdn.jsdelivr.net/gh/Ice0011/happ-routing-data@1f19f9766d66cd857c3bcb319afb66fb7a463a0c/geosite.dat",
+  "LastUpdated": "1798121893",
   "DnsHosts": {
     "lkfl2.nalog.ru": "213.24.64.175",
     "lknpd.nalog.ru": "213.24.64.181"
