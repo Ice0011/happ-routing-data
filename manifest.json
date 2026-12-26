@@ -1,20 +1,20 @@
 {
   "added_domain_rules": 3000,
   "added_exact_host_rules": 40,
-  "added_ipv4_prefixes": 111,
+  "added_ipv4_prefixes": 113,
   "added_suffix_rules": 2960,
   "bytes": {
-    "geoip": 437457,
+    "geoip": 435947,
     "geosite": 121515,
     "limit": 3000000,
-    "total": 558972
+    "total": 557462
   },
-  "data_commit": "7c635272fa4385746e3c0277f46be6b461177b7d",
+  "data_commit": "5a145a62d43f1e937347599ca7e8175bfda14c26",
   "sha256": {
-    "geoip.dat": "8dd48782aa990f81f211f42aacbf4ddd2ea8182ab22649b94b4af3b504f9ff50",
+    "geoip.dat": "ec2c311840f7a59513f80bb1385c8aa7ae9ff513d16182e365f0551064e221d1",
     "geosite.dat": "22ff3482eb1102ff973055316af8b562a3c8614373f2ac78a523dba79e3efea4",
-    "profile.json": "b55288ca1785ced6b685dd6aff567073ba683631b2b231d356f83ef2bf258c39",
-    "routing.txt": "861e4dcdfdbe2d2c5c9bc5acf3703adaa2d9bf80c012c64f559427e5ca42015e"
+    "profile.json": "69b4f9636bc60f360fe7d9f26eaa1afa514d6dc8ddefd0086e34e8219d217940",
+    "routing.txt": "519b1f281052ae8224533f7825dac3175336daddc2998651ee51ba5d3575aa30"
   },
   "source_domain_counts": {
     "banking": 987,
@@ -29,22 +29,22 @@
     "w1zardz": 1601
   },
   "source_sha256": {
-    "banking": "a947fb3b00fa4341ecd95f271e73c496beabaab128bb64415884254bfb252e18",
-    "geoip": "294477b20946a655b26ac0bbfe5e20acca1d40546f91d38d4a95181524499da7",
+    "banking": "2213ec1f9cd17b3e85f2c62ff886f7db1724de6164ac7fdfd6c884d13f0d4a64",
+    "geoip": "97cfa4175cb5e2c6d12b6322247a95ec293cbebfa7c172d3f6c401748f061ca4",
     "geosite": "e0677a9d8e8cda8190490edcb5045f23734cc27cba7de229d83bea7aa0fe429f",
     "grimbird": "65683a8805fa8b29e890dc3980edd56fa3b75a31b973d073ca186d3a23892d1d",
     "happyfeed": "f9796eb4602e2f2f625ddb5c21d7b42885cb36af731445dc718ae776c4258c75",
     "itdog-outside": "1eea61579a34f125cc079f20c55398199ba407efcc3ee87023bee5e4a9ca2671",
-    "lib4u": "515cde0bdcdf6707187052f25a21383c1a1b7b5f91c846b8d56c6d4464f2c61d",
-    "matrix-domestic": "1787f330792c94d0021f3dbaafe7eea36dfa4c02b04d64760a0af91499ee7f57",
+    "lib4u": "7f3ad4f19b7fb9ac7c56a3bd67e3a72b45247ec34d4b900ee7be9aaa3b1f3560",
+    "matrix-domestic": "a3eee3343f558c229e40211858c950319b44d3a38dd19f80000cad67bbf82ba3",
     "opencck": "146498e23d5f5922e4ee93e33cbebbd5e6114b86bc736f7d63fdbf7bd5bdef91",
     "pincetgore": "41b420740243f7b522410539a684e5575f4d6865478c33ef2c9913291118652b",
     "w1zardz-domains": "9aecc11afb42b8e31db7f02f4d0fc8127ee6c29377b5129d7d0606fa755e5be7",
-    "w1zardz-ip": "0e9411b10f205d77c10abb29d57be3eb4312a94fbace4a02d568865b00283ee8"
+    "w1zardz-ip": "bef7486475bd9717064df46adc71edec1e9e735cb950c838665fbdf2847ef188"
   },
   "sources": {
     "banking": "https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/main/rules/domains_banking.list",
-    "geoip": "https://raw.githubusercontent.com/hydraponique/roscomvpn-geoip/202612251022/release/geoip.dat",
+    "geoip": "https://raw.githubusercontent.com/hydraponique/roscomvpn-geoip/202612260949/release/geoip.dat",
     "geosite": "https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/202612050717/release/geosite.dat",
     "grimbird": "https://raw.githubusercontent.com/GrimbirdUsers/ru-routing-dat/main/geosite.dat",
     "happyfeed": "https://raw.githubusercontent.com/HappyFeedFriends/ru-ip-routes/main/output/ru-domains.txt",
@@ -58,5 +58,5 @@
   },
   "unique_candidate_domains": 24181,
   "upstream": "https://raw.githubusercontent.com/hydraponique/roscomvpn-routing/main/HAPP/DEFAULT.JSON",
-  "version": "1798208117"
+  "version": "1798292401"
 }
