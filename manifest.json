@@ -1,50 +1,50 @@
 {
-  "added_domain_rules": 2997,
+  "added_domain_rules": 3006,
   "added_exact_host_rules": 53,
-  "added_ipv4_prefixes": 113,
-  "added_suffix_rules": 2944,
+  "added_ipv4_prefixes": 100,
+  "added_suffix_rules": 2953,
   "bytes": {
-    "geoip": 435947,
-    "geosite": 121401,
+    "geoip": 292757,
+    "geosite": 121559,
     "limit": 3000000,
-    "total": 557348
+    "total": 414316
   },
-  "data_commit": "b976c5682994947c46492c70fb18c99205d3f26f",
+  "data_commit": "7fe34f2c56bbfd34587a6cecf582ace224523226",
   "sha256": {
-    "geoip.dat": "ec2c311840f7a59513f80bb1385c8aa7ae9ff513d16182e365f0551064e221d1",
-    "geosite.dat": "1651f6e6aba62a4b6da1d8b4f14d211d3e5a07c5690b7dc30d907ca17c650a7a",
-    "profile.json": "6cb8eddd8c83cf7fd9ebc02ad0960a5e2d8daeaeb95be2bd5ef2171f53d5575c",
-    "routing.txt": "855aa9461dc34c1006e639f237a8f46f382ebb9db2d5103cb8059964f197aab3"
+    "geoip.dat": "9d5a24bbe6721ce344449bbbb0ba67192cead64633711eb3bcd265162ed0d712",
+    "geosite.dat": "52f70f624fa4a3cf2bea09110b1bf2b626b56e385b4c797c48287122f6b28a2b",
+    "profile.json": "01002b498e131aa2f9ffcd90f1f29a7eaa605eeca743126e7d6a2e0713ae0d65",
+    "routing.txt": "31b33f3b596593f84e4c701833f6be6b05c0c84e5a9b1bfd3ed668ae13b3dc54"
   },
   "source_domain_counts": {
     "banking": 987,
     "grimbird": 962,
-    "happyfeed": 893,
+    "happyfeed": 895,
     "itdog-outside": 38,
-    "lib4u": 2490,
-    "matrix-domestic": 1755,
+    "lib4u": 2502,
+    "matrix-domestic": 1758,
     "opencck": 19729,
     "pincetgore": 821,
     "reviewed-service-roots": 2,
     "w1zardz": 1601
   },
   "source_sha256": {
-    "banking": "59d86fbef0b6737292d9f5bfbc73c072c9654e8451b04db49ec154b4f0c6fbc6",
-    "geoip": "97cfa4175cb5e2c6d12b6322247a95ec293cbebfa7c172d3f6c401748f061ca4",
+    "banking": "322508a82b4ebed9fc34a16087063bfe85f1dc11f09c24dca326f55a82b46acd",
+    "geoip": "14cc11422ccb8d626a0f3b317d5c41dbb0f2ac2221bee709cac29ac99198d222",
     "geosite": "e0677a9d8e8cda8190490edcb5045f23734cc27cba7de229d83bea7aa0fe429f",
     "grimbird": "986c437e8dffc656ba8c0d894057a0d150d1a70ddfe14d8f15ac42e60694aba6",
-    "happyfeed": "f9796eb4602e2f2f625ddb5c21d7b42885cb36af731445dc718ae776c4258c75",
+    "happyfeed": "cf872aa886912d109794d2327aaa63284bb4e39409e26454088fa3644a9e52a2",
     "itdog-outside": "1eea61579a34f125cc079f20c55398199ba407efcc3ee87023bee5e4a9ca2671",
-    "lib4u": "22f1886e113dadd19eae52cef5af79930c64df53d8aae24d6d2eabc25274df56",
-    "matrix-domestic": "24e3bd6fc8b134e4b6e4b5a197ea56fe5a2c78b1b4f08cab26debbe384db24ae",
+    "lib4u": "b1a04dc1a1cc066b18a933bac40a50928ac8007eb408fda6e5893d4dfe843f21",
+    "matrix-domestic": "658f08569dc2f1356bf6c29f1d9842a49601eb5b23a84ac171299bd75cc5ceca",
     "opencck": "146498e23d5f5922e4ee93e33cbebbd5e6114b86bc736f7d63fdbf7bd5bdef91",
     "pincetgore": "8d0a294c07b2e43dcc39a0ba4d3f18279d2198d191d4cbfaf515c3d0dca2eba6",
     "w1zardz-domains": "9aecc11afb42b8e31db7f02f4d0fc8127ee6c29377b5129d7d0606fa755e5be7",
-    "w1zardz-ip": "327bd52e393e84e56cc03b6216b8028f8b369de1a8a7e9996bdf93d6b7866a9a"
+    "w1zardz-ip": "dd2fb3811246db1daa58558f0878105ef825b0ef46f96c02bc16a3bf7c3a2e4b"
   },
   "sources": {
     "banking": "https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/main/rules/domains_banking.list",
-    "geoip": "https://raw.githubusercontent.com/hydraponique/roscomvpn-geoip/202612281116/release/geoip.dat",
+    "geoip": "https://raw.githubusercontent.com/hydraponique/roscomvpn-geoip/202612291050/release/geoip.dat",
     "geosite": "https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/202612050717/release/geosite.dat",
     "grimbird": "https://raw.githubusercontent.com/GrimbirdUsers/ru-routing-dat/main/geosite.dat",
     "happyfeed": "https://raw.githubusercontent.com/HappyFeedFriends/ru-ip-routes/main/output/ru-domains.txt",
@@ -56,7 +56,7 @@
     "w1zardz-domains": "https://raw.githubusercontent.com/w1zardz/amnezia-vpn-russia-split-tunneling/master/dist/ru-direct-domains.txt",
     "w1zardz-ip": "https://raw.githubusercontent.com/w1zardz/amnezia-vpn-russia-split-tunneling/master/dist/ru-direct-ipv4.txt"
   },
-  "unique_candidate_domains": 24176,
+  "unique_candidate_domains": 24185,
   "upstream": "https://raw.githubusercontent.com/hydraponique/roscomvpn-routing/main/HAPP/DEFAULT.JSON",
-  "version": "1798477931"
+  "version": "1798557809"
 }
