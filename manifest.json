@@ -1,50 +1,50 @@
 {
   "added_domain_rules": 3008,
   "added_exact_host_rules": 53,
-  "added_ipv4_prefixes": 112,
+  "added_ipv4_prefixes": 100,
   "added_suffix_rules": 2955,
   "bytes": {
-    "geoip": 435979,
+    "geoip": 292967,
     "geosite": 121589,
     "limit": 3000000,
-    "total": 557568
+    "total": 414556
   },
-  "data_commit": "3d0175d12045667459e4c6a88c783b6b9ccb4713",
+  "data_commit": "aceefa00cb8ea32775f0f50a900ac9150f1066d8",
   "sha256": {
-    "geoip.dat": "736827932435fdda2517677c74b4e84fb7ca66590437dbb93e3b6a6f0c37e474",
+    "geoip.dat": "7bb7ed8b422f652645123e4d7d6482a263753975891c7a827ba8115f451b9202",
     "geosite.dat": "df66297b8e1856532e7f0128b42b77d9be2e23debee80964c3c90af4811ce6ed",
-    "profile.json": "d6ec31b2f63930edfdbceafda32a9d6ddb054de82f479636739e50cffbcc216b",
-    "routing.txt": "611c1f4f65814191cffa1c88b99e50ff4c5cf877ca3010bf94483d977ca6fc7b"
+    "profile.json": "215ff079efc11b4830d9f95780de96a5d45d9bc752aa9bdae08f1cc32b44d53f",
+    "routing.txt": "9d2f5d80820d65880fa9c90adca1bdc0137809ea6bf1a671d0784644d565c5c3"
   },
   "source_domain_counts": {
     "banking": 987,
     "grimbird": 963,
     "happyfeed": 895,
     "itdog-outside": 38,
-    "lib4u": 2504,
-    "matrix-domestic": 1759,
+    "lib4u": 2506,
+    "matrix-domestic": 1762,
     "opencck": 19729,
     "pincetgore": 821,
     "reviewed-service-roots": 2,
     "w1zardz": 1603
   },
   "source_sha256": {
-    "banking": "2cafce3b01c99d2a80853f10e5a249a08ada1539a5046b70a1b92d1085a4e34f",
-    "geoip": "2dfaa968d1800abda02b1f368bbc709dbc028801854c95a4fe1c831e7f8ec7a3",
+    "banking": "4dcbc005e43d1c3de6e459fa6513303219c4b7f868061b5568262bb425782877",
+    "geoip": "5414bcda3531fb4eac4083765ad836fba428735b9115ff818ee51bfaa439ac5d",
     "geosite": "e0677a9d8e8cda8190490edcb5045f23734cc27cba7de229d83bea7aa0fe429f",
     "grimbird": "c5deb8693c84a509c46bde4ccdf5825b54fa4f268d5465e19d896a119a08ddc5",
     "happyfeed": "cf872aa886912d109794d2327aaa63284bb4e39409e26454088fa3644a9e52a2",
     "itdog-outside": "1eea61579a34f125cc079f20c55398199ba407efcc3ee87023bee5e4a9ca2671",
-    "lib4u": "9e01a4ec6cfbdcae59c43e90f6442cc646327419b3ac1101fca5c49ac255c9a6",
-    "matrix-domestic": "13a88e58842af2b5aec0fb25bea60eb805dc708124d9bf8c2955b14ebe43e9de",
+    "lib4u": "5769658aa735c5b146f1fd9f434a179928123df59b5ec3bc5c1448bb717f60cb",
+    "matrix-domestic": "ced8fb4d4b431a504ace0a38b59b1a5fe2b60b8a8260bfff5e7338a8ff45df4c",
     "opencck": "146498e23d5f5922e4ee93e33cbebbd5e6114b86bc736f7d63fdbf7bd5bdef91",
     "pincetgore": "8d0a294c07b2e43dcc39a0ba4d3f18279d2198d191d4cbfaf515c3d0dca2eba6",
     "w1zardz-domains": "03674fb0386bc8266f85c833c968cccc5ca0e5acf6410e8c87ff6a0bf31264d7",
-    "w1zardz-ip": "3664b4287043007601c0149257d5a956a1257b77f2cd51d1b78c918cae08ce4d"
+    "w1zardz-ip": "25be51b3cecdcae1b37c4588a8efd95d1ded8a5a018f13d7700d730cc43edbe7"
   },
   "sources": {
     "banking": "https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/main/rules/domains_banking.list",
-    "geoip": "https://raw.githubusercontent.com/hydraponique/roscomvpn-geoip/202612311043/release/geoip.dat",
+    "geoip": "https://raw.githubusercontent.com/hydraponique/roscomvpn-geoip/202701011057/release/geoip.dat",
     "geosite": "https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/202612050717/release/geosite.dat",
     "grimbird": "https://raw.githubusercontent.com/GrimbirdUsers/ru-routing-dat/main/geosite.dat",
     "happyfeed": "https://raw.githubusercontent.com/HappyFeedFriends/ru-ip-routes/main/output/ru-domains.txt",
@@ -56,7 +56,7 @@
     "w1zardz-domains": "https://raw.githubusercontent.com/w1zardz/amnezia-vpn-russia-split-tunneling/master/dist/ru-direct-domains.txt",
     "w1zardz-ip": "https://raw.githubusercontent.com/w1zardz/amnezia-vpn-russia-split-tunneling/master/dist/ru-direct-ipv4.txt"
   },
-  "unique_candidate_domains": 24189,
+  "unique_candidate_domains": 24191,
   "upstream": "https://raw.githubusercontent.com/hydraponique/roscomvpn-routing/main/HAPP/DEFAULT.JSON",
-  "version": "1798728722"
+  "version": "1798816767"
 }
